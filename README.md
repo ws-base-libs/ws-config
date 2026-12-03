@@ -1,5 +1,10 @@
 # ws-config
 
+> [!WARNING]
+> **Archived / Superseded** — This repository has been superseded by [`ws-config-cpp23`](https://github.com/ws-base-libs/ws-config-cpp23) (`v0.2.0+`).
+>
+> All features from `ws-config` (`v0.1.0`) — including exception-free `load_json`, recursive `deep_merge`, and declarative JSON-Schema validation with dotted field-path errors — have been amalgamated into [`ws-config-cpp23`](https://github.com/ws-base-libs/ws-config-cpp23) alongside three-tier config merging, Tier-3 whitelist enforcement, and field-level hot-reload diffing. This repository is being archived and retained for historical and pinned-consumer compatibility only.
+
 **JSON config loading, schema validation, and tree merging for C++23.** Three
 things, and it stops there.
 
