@@ -129,4 +129,4 @@ tests/test_config.cpp        standalone suite
 
 ## Licence
 
-To be added by the owning organisation.
+MIT, see [LICENSE](LICENSE).
